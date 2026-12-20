@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="52" height="20" viewBox="0 0 52 20" role="img" aria-label="Terminal prompt">
+  <style>
+    @keyframes blink {
+      50% { opacity: 0.15; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: blink 1.6s ease-in-out infinite; }
+    }
+  </style>
   <path d="m3 5 6 5-6 5" fill="none" stroke="#808892" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M15 15h9" fill="none" stroke="#d4aa20" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="cursor" d="M15 15h9" fill="none" stroke="#d4aa20" stroke-width="2.5" stroke-linecap="round"/>
 </svg>
