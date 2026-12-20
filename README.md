@@ -26,4 +26,4 @@ Senior Vice President of Not Being Interested
 
 *This is an automated response. Please do not reply.*
 
-[![A jet flies over the Vice City sign at sunset in Grand Theft Auto VI.](assets/vice-city.jpg)](https://www.rockstargames.com/VI/media/screenshots)
+[![A jet flies behind the Vice City sign as its letters light up at sunset in Grand Theft Auto VI.](assets/vice-city.svg)](https://www.rockstargames.com/VI/media/screenshots)
