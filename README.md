@@ -1,4 +1,4 @@
-![A woman in a red plaid shirt holding onto a streetlight at night](assets/streetlight.png)
+![A woman in a red plaid shirt holding onto a streetlight at night](assets/streetlight-night.svg)
 
 ![](assets/terminal-prompt.svg)
 
