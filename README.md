@@ -1,3 +1,5 @@
+![A woman in a red plaid shirt holding onto a streetlight at night](assets/streetlight.png)
+
 ![](assets/terminal-prompt.svg)
 
 I automate boring tasks, build questionable software and help port GTA VI to PC.
