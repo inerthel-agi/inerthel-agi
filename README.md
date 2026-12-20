@@ -1,12 +1,8 @@
 ![A woman in a red plaid shirt holding onto a streetlight at night](assets/streetlight-night.svg)
 
-![](assets/terminal-prompt.svg)
-
-I automate boring tasks, build questionable software and help port GTA VI to PC.
-
 <picture>
   <source media="(max-width: 760px)" srcset="assets/recruiter-mobile.svg">
-  <img src="assets/recruiter.svg" alt="LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.” My reply types itself below.">
+  <img src="assets/recruiter.svg" alt="I automate boring tasks, build questionable software and help port GTA VI to PC. LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.” My reply types itself below.">
 </picture>
 
 <details>
