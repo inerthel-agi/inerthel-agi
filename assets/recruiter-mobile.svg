@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="792" viewBox="0 0 370 792" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.” A rejection email types itself below.</title>
+  <style>
+    #reply { fill: #1f2328 }
+    #cursor { opacity: 0 }
+    @media (prefers-color-scheme: dark) { #reply { fill: #f0f6fc } }
+    @keyframes notify {
+      0% { opacity: 0; transform: translateX(370px); animation-timing-function: cubic-bezier(.16,1,.3,1) }
+      1%, 12% { opacity: 1; transform: translateX(0); animation-timing-function: ease-in }
+      13%, 100% { opacity: 0; transform: translateX(370px) }
+    }
+    @keyframes type {
+      0%, 2% { stroke-dashoffset: calc(6820.8px + var(--start)) }
+      33%, 100% { stroke-dashoffset: var(--start) }
+    }
+    @keyframes follow {
+      0%, 2% { stroke-dashoffset: var(--start) }
+      33%, 100% { stroke-dashoffset: calc(var(--start) - 6820.8px) }
+    }
+    @keyframes caret { 0%, 1%, 33%, 100% { opacity: 0 } 1.1%, 32.9% { opacity: 1 } }
+    @keyframes clear { 0%, 98% { opacity: 1 } 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: no-preference) {
+      #notification { animation: notify 45s infinite }
+      path { stroke-dasharray: 6820.8 13641.6; animation: type 45s steps(812) infinite }
+      #cursor { animation: caret 45s linear infinite }
+      line { animation: follow 45s steps(812) infinite }
+      #reply { animation: clear 45s ease-out infinite }
+    }
+  </style>
+  <defs>
+    <!-- The offset of each row counts the width of all preceding characters. -->
+    <mask id="typed" maskUnits="userSpaceOnUse" x="0" y="0" width="370" height="792">
+      <g fill="none" stroke="white" stroke-width="22">
+        <path style="--start:0px" d="M1 95h184.8"/>
+        <path style="--start:184.8px" d="M1 131h352.8"/>
+        <path style="--start:537.6px" d="M1 167h252"/>
+        <path style="--start:789.6px" d="M1 189h252"/>
+        <path style="--start:1041.6px" d="M1 211h285.6"/>
+        <path style="--start:1327.2px" d="M1 233h235.2"/>
+        <path style="--start:1562.4px" d="M1 269h285.6"/>
+        <path style="--start:1848px" d="M1 291h268.8"/>
+        <path style="--start:2116.8px" d="M1 313h243.6"/>
+        <path style="--start:2360.4px" d="M1 349h302.4"/>
+        <path style="--start:2662.8px" d="M1 371h285.6"/>
+        <path style="--start:2948.4px" d="M1 393h277.2"/>
+        <path style="--start:3225.6px" d="M1 415h294"/>
+        <path style="--start:3519.6px" d="M1 437h310.8"/>
+        <path style="--start:3830.4px" d="M1 473h310.8"/>
+        <path style="--start:4141.2px" d="M1 495h310.8"/>
+        <path style="--start:4452px" d="M1 517h277.2"/>
+        <path style="--start:4729.2px" d="M1 539h193.2"/>
+        <path style="--start:4922.4px" d="M1 575h268.8"/>
+        <path style="--start:5191.2px" d="M1 597h327.6"/>
+        <path style="--start:5518.8px" d="M1 619h302.4"/>
+        <path style="--start:5821.2px" d="M1 655h109.2"/>
+        <path style="--start:5930.4px" d="M1 677h100.8"/>
+        <path style="--start:6031.2px" d="M1 699h176.4"/>
+        <path style="--start:6207.6px" d="M1 721h193.2"/>
+        <path style="--start:6400.8px" d="M1 757h252"/>
+        <path style="--start:6652.8px" d="M1 779h168"/>
+      </g>
+    </mask>
+  </defs>
+  <svg width="370" height="66" overflow="hidden">
+    <g id="notification" font-family="Arial, Helvetica, sans-serif">
+      <rect x=".5" y=".5" width="369" height="65" rx="9" fill="#161b22" stroke="#3d444d"/>
+      <rect x="13" y="17" width="32" height="32" rx="5" fill="#0a66c2"/>
+      <text x="29" y="42" text-anchor="middle" font-size="26" font-weight="bold" fill="white">in</text>
+      <text x="57" y="26" font-size="13" font-weight="bold" fill="#f0f6fc">LinkedIn · Recruiter</text>
+      <text x="356" y="26" text-anchor="end" font-size="12" fill="#9198a1">now</text>
+      <text x="57" y="47" font-size="13" fill="#d1d7e0">Hi <tspan fill="#e3b341">[First Name]</tspan>, I carefully reviewed your profile.</text>
+    </g>
+  </svg>
+  <g id="reply" mask="url(#typed)" font-family="Consolas, 'Liberation Mono', monospace" font-size="14">
+    <text x="1" y="100" textLength="184.8" lengthAdjust="spacingAndGlyphs">Dear [Recruiter Name],</text>
+    <text x="1" y="136" textLength="352.8" lengthAdjust="spacingAndGlyphs">Thank you for your interest in my profile.</text>
+    <text x="1" y="172" textLength="252" lengthAdjust="spacingAndGlyphs">After careful consideration, I</text>
+    <text x="1" y="194" textLength="252" lengthAdjust="spacingAndGlyphs">regret to inform you that I’ve</text>
+    <text x="1" y="216" textLength="285.6" lengthAdjust="spacingAndGlyphs">decided to move forward with other</text>
+    <text x="1" y="238" textLength="235.2" lengthAdjust="spacingAndGlyphs">recruiters who know my name.</text>
+    <text x="1" y="274" textLength="285.6" lengthAdjust="spacingAndGlyphs">Despite your impressive ability to</text>
+    <text x="1" y="296" textLength="268.8" lengthAdjust="spacingAndGlyphs">copy and paste, your application</text>
+    <text x="1" y="318" textLength="243.6" lengthAdjust="spacingAndGlyphs">did not meet my expectations.</text>
+    <text x="1" y="354" textLength="302.4" lengthAdjust="spacingAndGlyphs">As for cultural fit, I’d rather suck</text>
+    <text x="1" y="376" textLength="285.6" lengthAdjust="spacingAndGlyphs">Rockstar’s dick than work for your</text>
+    <text x="1" y="398" textLength="277.2" lengthAdjust="spacingAndGlyphs">shitty company. You still haven’t</text>
+    <text x="1" y="420" textLength="294" lengthAdjust="spacingAndGlyphs">adopted AI, but somehow you figured</text>
+    <text x="1" y="442" textLength="310.8" lengthAdjust="spacingAndGlyphs">out how to automate rejection emails.</text>
+    <text x="1" y="478" textLength="310.8" lengthAdjust="spacingAndGlyphs">Due to the high volume of unsolicited</text>
+    <text x="1" y="500" textLength="310.8" lengthAdjust="spacingAndGlyphs">messages, I will be unable to provide</text>
+    <text x="1" y="522" textLength="277.2" lengthAdjust="spacingAndGlyphs">individual feedback. I trust this</text>
+    <text x="1" y="544" textLength="193.2" lengthAdjust="spacingAndGlyphs">process feels familiar.</text>
+    <text x="1" y="580" textLength="268.8" lengthAdjust="spacingAndGlyphs">I wish you every success in your</text>
+    <text x="1" y="602" textLength="327.6" lengthAdjust="spacingAndGlyphs">continued search for someone willing to</text>
+    <text x="1" y="624" textLength="302.4" lengthAdjust="spacingAndGlyphs">do three jobs for the salary of one.</text>
+    <text x="1" y="660" textLength="109.2" lengthAdjust="spacingAndGlyphs">Kind regards,</text>
+    <text x="1" y="682" textLength="100.8" lengthAdjust="spacingAndGlyphs" font-weight="bold">[First Name]</text>
+    <text x="1" y="704" textLength="176.4" lengthAdjust="spacingAndGlyphs">Senior Vice President</text>
+    <text x="1" y="726" textLength="193.2" lengthAdjust="spacingAndGlyphs">of Not Being Interested</text>
+    <text x="1" y="762" textLength="252" lengthAdjust="spacingAndGlyphs" font-style="italic">This is an automated response.</text>
+    <text x="1" y="784" textLength="168" lengthAdjust="spacingAndGlyphs" font-style="italic">Please do not reply.</text>
+  </g>
+  <g id="cursor" stroke="#d4aa20" stroke-width="17" stroke-dasharray="2 13641.6">
+    <line style="--start:0px" x1="1" x2="185.8" y1="95" y2="95"/>
+    <line style="--start:184.8px" x1="1" x2="353.8" y1="131" y2="131"/>
+    <line style="--start:537.6px" x1="1" x2="253" y1="167" y2="167"/>
+    <line style="--start:789.6px" x1="1" x2="253" y1="189" y2="189"/>
+    <line style="--start:1041.6px" x1="1" x2="286.6" y1="211" y2="211"/>
+    <line style="--start:1327.2px" x1="1" x2="236.2" y1="233" y2="233"/>
+    <line style="--start:1562.4px" x1="1" x2="286.6" y1="269" y2="269"/>
+    <line style="--start:1848px" x1="1" x2="269.8" y1="291" y2="291"/>
+    <line style="--start:2116.8px" x1="1" x2="244.6" y1="313" y2="313"/>
+    <line style="--start:2360.4px" x1="1" x2="303.4" y1="349" y2="349"/>
+    <line style="--start:2662.8px" x1="1" x2="286.6" y1="371" y2="371"/>
+    <line style="--start:2948.4px" x1="1" x2="278.2" y1="393" y2="393"/>
+    <line style="--start:3225.6px" x1="1" x2="295" y1="415" y2="415"/>
+    <line style="--start:3519.6px" x1="1" x2="311.8" y1="437" y2="437"/>
+    <line style="--start:3830.4px" x1="1" x2="311.8" y1="473" y2="473"/>
+    <line style="--start:4141.2px" x1="1" x2="311.8" y1="495" y2="495"/>
+    <line style="--start:4452px" x1="1" x2="278.2" y1="517" y2="517"/>
+    <line style="--start:4729.2px" x1="1" x2="194.2" y1="539" y2="539"/>
+    <line style="--start:4922.4px" x1="1" x2="269.8" y1="575" y2="575"/>
+    <line style="--start:5191.2px" x1="1" x2="328.6" y1="597" y2="597"/>
+    <line style="--start:5518.8px" x1="1" x2="303.4" y1="619" y2="619"/>
+    <line style="--start:5821.2px" x1="1" x2="110.2" y1="655" y2="655"/>
+    <line style="--start:5930.4px" x1="1" x2="101.8" y1="677" y2="677"/>
+    <line style="--start:6031.2px" x1="1" x2="177.4" y1="699" y2="699"/>
+    <line style="--start:6207.6px" x1="1" x2="194.2" y1="721" y2="721"/>
+    <line style="--start:6400.8px" x1="1" x2="253" y1="757" y2="757"/>
+    <line style="--start:6652.8px" x1="1" x2="169" y1="779" y2="779"/>
+  </g>
+</svg>

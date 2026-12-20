@@ -4,7 +4,13 @@
 
 I automate boring tasks, build questionable software and help port GTA VI to PC.
 
-![LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.”](assets/recruiter.svg)
+<picture>
+  <source media="(max-width: 760px)" srcset="assets/recruiter-mobile.svg">
+  <img src="assets/recruiter.svg" alt="LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.” My reply types itself below.">
+</picture>
+
+<details>
+<summary>Read the full email</summary>
 
 Dear [Recruiter Name],
 
@@ -25,5 +31,7 @@ Kind regards,<br>
 Senior Vice President of Not Being Interested
 
 *This is an automated response. Please do not reply.*
+
+</details>
 
 [![A jet flies behind the Vice City sign as its letters light up at sunset in Grand Theft Auto VI.](assets/vice-city.svg)](https://www.rockstargames.com/VI/media/screenshots)

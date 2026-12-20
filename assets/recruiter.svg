@@ -1,21 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="370" height="66" viewBox="0 0 370 66" role="img" aria-labelledby="title">
-  <title id="title">LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.”</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="606" viewBox="0 0 810 606" role="img" aria-labelledby="title">
+  <title id="title">LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.” A rejection email types itself below.</title>
   <style>
+    #reply { fill: #1f2328 }
+    #cursor { opacity: 0 }
+    @media (prefers-color-scheme: dark) { #reply { fill: #f0f6fc } }
     @keyframes notify {
-      0% { opacity: 0; transform: translateX(100%); animation-timing-function: cubic-bezier(.16, 1, .3, 1); }
-      6%, 68.5% { opacity: 1; transform: translateX(0); animation-timing-function: ease-in; }
-      73%, 100% { opacity: 0; transform: translateX(100%); }
+      0% { opacity: 0; transform: translateX(370px); animation-timing-function: cubic-bezier(.16,1,.3,1) }
+      1%, 12% { opacity: 1; transform: translateX(0); animation-timing-function: ease-in }
+      13%, 100% { opacity: 0; transform: translateX(370px) }
     }
+    @keyframes type {
+      0%, 2% { stroke-dashoffset: calc(7891.2px + var(--start)) }
+      33%, 100% { stroke-dashoffset: var(--start) }
+    }
+    @keyframes follow {
+      0%, 2% { stroke-dashoffset: var(--start) }
+      33%, 100% { stroke-dashoffset: calc(var(--start) - 7891.2px) }
+    }
+    @keyframes caret { 0%, 1%, 33%, 100% { opacity: 0 } 1.1%, 32.9% { opacity: 1 } }
+    @keyframes clear { 0%, 98% { opacity: 1 } 100% { opacity: 0 } }
     @media (prefers-reduced-motion: no-preference) {
-      #notification { animation: notify 8s infinite; }
+      #notification { animation: notify 45s infinite }
+      path { stroke-dasharray: 7891.2 15782.4; animation: type 45s steps(822) infinite }
+      #cursor { animation: caret 45s linear infinite }
+      line { animation: follow 45s steps(822) infinite }
+      #reply { animation: clear 45s ease-out infinite }
     }
   </style>
-  <g id="notification" font-family="Arial, Helvetica, sans-serif">
-    <rect x=".5" y=".5" width="369" height="65" rx="9" fill="#161b22" stroke="#3d444d"/>
-    <rect x="13" y="17" width="32" height="32" rx="5" fill="#0a66c2"/>
-    <text x="29" y="42" text-anchor="middle" font-size="26" font-weight="bold" fill="white">in</text>
-    <text x="57" y="26" font-size="13" font-weight="bold" fill="#f0f6fc">LinkedIn · Recruiter</text>
-    <text x="356" y="26" text-anchor="end" font-size="12" fill="#9198a1">now</text>
-    <text x="57" y="47" font-size="13" fill="#d1d7e0">Hi <tspan fill="#e3b341">[First Name]</tspan>, I carefully reviewed your profile.</text>
+  <defs>
+    <!-- The offset of each row counts the width of all preceding characters. -->
+    <mask id="typed" maskUnits="userSpaceOnUse" x="0" y="0" width="810" height="606">
+      <g fill="none" stroke="white" stroke-width="24">
+        <path style="--start:0px" d="M1 96h211.2"/>
+        <path style="--start:211.2px" d="M1 134h403.2"/>
+        <path style="--start:614.4px" d="M1 172h585.6"/>
+        <path style="--start:1200px" d="M1 196h604.8"/>
+        <path style="--start:1804.8px" d="M1 234h480"/>
+        <path style="--start:2284.8px" d="M1 258h441.6"/>
+        <path style="--start:2726.4px" d="M1 296h547.2"/>
+        <path style="--start:3273.6px" d="M1 320h566.4"/>
+        <path style="--start:3840px" d="M1 344h585.6"/>
+        <path style="--start:4425.6px" d="M1 382h643.2"/>
+        <path style="--start:5068.8px" d="M1 406h624"/>
+        <path style="--start:5692.8px" d="M1 444h508.8"/>
+        <path style="--start:6201.6px" d="M1 468h528"/>
+        <path style="--start:6729.6px" d="M1 506h124.8"/>
+        <path style="--start:6854.4px" d="M1 530h115.2"/>
+        <path style="--start:6969.6px" d="M1 554h432"/>
+        <path style="--start:7401.6px" d="M1 592h489.6"/>
+      </g>
+    </mask>
+  </defs>
+  <svg width="370" height="66" overflow="hidden">
+    <g id="notification" font-family="Arial, Helvetica, sans-serif">
+      <rect x=".5" y=".5" width="369" height="65" rx="9" fill="#161b22" stroke="#3d444d"/>
+      <rect x="13" y="17" width="32" height="32" rx="5" fill="#0a66c2"/>
+      <text x="29" y="42" text-anchor="middle" font-size="26" font-weight="bold" fill="white">in</text>
+      <text x="57" y="26" font-size="13" font-weight="bold" fill="#f0f6fc">LinkedIn · Recruiter</text>
+      <text x="356" y="26" text-anchor="end" font-size="12" fill="#9198a1">now</text>
+      <text x="57" y="47" font-size="13" fill="#d1d7e0">Hi <tspan fill="#e3b341">[First Name]</tspan>, I carefully reviewed your profile.</text>
+    </g>
+  </svg>
+  <g id="reply" mask="url(#typed)" font-family="Consolas, 'Liberation Mono', monospace" font-size="16">
+    <text x="1" y="102" textLength="211.2" lengthAdjust="spacingAndGlyphs">Dear [Recruiter Name],</text>
+    <text x="1" y="140" textLength="403.2" lengthAdjust="spacingAndGlyphs">Thank you for your interest in my profile.</text>
+    <text x="1" y="178" textLength="585.6" lengthAdjust="spacingAndGlyphs">After careful consideration, I regret to inform you that I’ve</text>
+    <text x="1" y="202" textLength="604.8" lengthAdjust="spacingAndGlyphs">decided to move forward with other recruiters who know my name.</text>
+    <text x="1" y="240" textLength="480" lengthAdjust="spacingAndGlyphs">Despite your impressive ability to copy and paste,</text>
+    <text x="1" y="264" textLength="441.6" lengthAdjust="spacingAndGlyphs">your application did not meet my expectations.</text>
+    <text x="1" y="302" textLength="547.2" lengthAdjust="spacingAndGlyphs">As for cultural fit, I’d rather suck Rockstar’s dick than</text>
+    <text x="1" y="326" textLength="566.4" lengthAdjust="spacingAndGlyphs">work for your shitty company. You still haven’t adopted AI,</text>
+    <text x="1" y="350" textLength="585.6" lengthAdjust="spacingAndGlyphs">but somehow you figured out how to automate rejection emails.</text>
+    <text x="1" y="388" textLength="643.2" lengthAdjust="spacingAndGlyphs">Due to the high volume of unsolicited messages, I will be unable to</text>
+    <text x="1" y="412" textLength="624" lengthAdjust="spacingAndGlyphs">provide individual feedback. I trust this process feels familiar.</text>
+    <text x="1" y="450" textLength="508.8" lengthAdjust="spacingAndGlyphs">I wish you every success in your continued search for</text>
+    <text x="1" y="474" textLength="528" lengthAdjust="spacingAndGlyphs">someone willing to do three jobs for the salary of one.</text>
+    <text x="1" y="512" textLength="124.8" lengthAdjust="spacingAndGlyphs">Kind regards,</text>
+    <text x="1" y="536" textLength="115.2" lengthAdjust="spacingAndGlyphs" font-weight="bold">[First Name]</text>
+    <text x="1" y="560" textLength="432" lengthAdjust="spacingAndGlyphs">Senior Vice President of Not Being Interested</text>
+    <text x="1" y="598" textLength="489.6" lengthAdjust="spacingAndGlyphs" font-style="italic">This is an automated response. Please do not reply.</text>
+  </g>
+  <g id="cursor" stroke="#d4aa20" stroke-width="19" stroke-dasharray="2 15782.4">
+    <line style="--start:0px" x1="1" x2="212.2" y1="96" y2="96"/>
+    <line style="--start:211.2px" x1="1" x2="404.2" y1="134" y2="134"/>
+    <line style="--start:614.4px" x1="1" x2="586.6" y1="172" y2="172"/>
+    <line style="--start:1200px" x1="1" x2="605.8" y1="196" y2="196"/>
+    <line style="--start:1804.8px" x1="1" x2="481" y1="234" y2="234"/>
+    <line style="--start:2284.8px" x1="1" x2="442.6" y1="258" y2="258"/>
+    <line style="--start:2726.4px" x1="1" x2="548.2" y1="296" y2="296"/>
+    <line style="--start:3273.6px" x1="1" x2="567.4" y1="320" y2="320"/>
+    <line style="--start:3840px" x1="1" x2="586.6" y1="344" y2="344"/>
+    <line style="--start:4425.6px" x1="1" x2="644.2" y1="382" y2="382"/>
+    <line style="--start:5068.8px" x1="1" x2="625" y1="406" y2="406"/>
+    <line style="--start:5692.8px" x1="1" x2="509.8" y1="444" y2="444"/>
+    <line style="--start:6201.6px" x1="1" x2="529" y1="468" y2="468"/>
+    <line style="--start:6729.6px" x1="1" x2="125.8" y1="506" y2="506"/>
+    <line style="--start:6854.4px" x1="1" x2="116.2" y1="530" y2="530"/>
+    <line style="--start:6969.6px" x1="1" x2="433" y1="554" y2="554"/>
+    <line style="--start:7401.6px" x1="1" x2="490.6" y1="592" y2="592"/>
   </g>
 </svg>
