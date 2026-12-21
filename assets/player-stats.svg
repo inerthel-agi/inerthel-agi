@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="592" viewBox="0 0 640 296" role="img" aria-labelledby="title">
-  <title id="title">inerthel’s player stats</title>
+  <title id="title">inerthel’s player stats and five-star wanted level</title>
   <style>
     text { font-family: Arial, sans-serif; font-size: 19px; font-weight: 600; fill: #fff }
     .value { text-anchor: end; font-variant-numeric: tabular-nums }
@@ -9,11 +9,19 @@
       13%, 96% { transform: scaleX(1) }
       100% { transform: scaleX(0) }
     }
+    /* Match the LinkedIn notification at 9% of the 45-second recruiter loop. */
+    @keyframes wanted {
+      0%, 9%, 97%, 100% { fill: #252933; stroke: #8c909b }
+      9.3% { fill: #fffce2; stroke: #fffce2 }
+      10%, 96% { fill: #ffcd55; stroke: #ffe69c }
+    }
     @media (prefers-reduced-motion: no-preference) {
       .bar { animation: fill 10s cubic-bezier(.24,.74,.24,1) infinite backwards }
+      #wanted use { animation: wanted 45s ease-out infinite backwards }
     }
   </style>
   <defs>
+    <path id="star" d="M0-15 4.3-5.3 15-4.5 6.9 2.6 9.3 13 0 7.5-9.3 13-6.9 2.6-15-4.5-4.3-5.3Z"/>
     <clipPath id="segments">
       <path d="M0 0h46v13H0zm50 0h46v13H50zm50 0h46v13h-46zm50 0h46v13h-46zm50 0h46v13h-46z"/>
     </clipPath>
@@ -21,7 +29,14 @@
   </defs>
   <rect width="640" height="296" fill="#17191e"/>
   <text x="23" y="51" style="font:italic 900 40px 'Arial Black',Arial,sans-serif;letter-spacing:-2px">inerthel</text>
-  <text x="207" y="47" style="font-size:13px;letter-spacing:3px;fill:#ffd0dd">PLAYER STATS</text>
+  <g id="wanted" transform="translate(224 37)" fill="#ffcd55" stroke="#ffe69c" stroke-width="1.5" stroke-linejoin="round">
+    <use xlink:href="#star"/>
+    <use xlink:href="#star" x="39" style="animation-delay:.28s"/>
+    <use xlink:href="#star" x="78" style="animation-delay:.56s"/>
+    <use xlink:href="#star" x="117" style="animation-delay:.84s"/>
+    <use xlink:href="#star" x="156" style="animation-delay:1.12s"/>
+  </g>
+  <text x="614" y="42" text-anchor="end" style="font-size:13px;letter-spacing:3px;fill:#ffd0dd">PLAYER STATS</text>
   <path stroke="#ff92ad" stroke-width="2" d="M0 72H640"/>
   <g transform="translate(24 101)">
     <path class="icon" d="M4 13H2V9l3-6h12l3 6v4h-2M6 13h10M3 8h16M2 13v4h3v-4m12 0v4h3v-4M5 11h2m8 0h2" transform="translate(0 -10)"/>
