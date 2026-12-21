@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 760px)" srcset="assets/recruiter-mobile.svg">
-  <img src="assets/recruiter.svg" alt="I automate boring tasks, build questionable software and help port GTA VI to PC. LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.” My reply types itself below.">
+  <img src="assets/recruiter.svg" alt="I automate boring tasks, build questionable software and help port GTA VI to PC. LinkedIn recruiter: “Hi [First Name], I carefully reviewed your profile.” My reply types itself below. MISSION PASSED. Recruiter rejected. +$0 +100 Respect.">
 </picture>
 
 <details>
@@ -10,23 +10,17 @@
 
 Dear [Recruiter Name],
 
-Thank you for your interest in my profile.
+After careful consideration, I’ve chosen a recruiter who knows my name.
 
-After careful consideration, I regret to inform you that I’ve decided to move forward with other recruiters who know my name.
+As for cultural fit, I’d rather suck Rockstar’s dick.
 
-Despite your impressive ability to copy and paste, your application did not meet my expectations.
-
-As for cultural fit, I’d rather suck Rockstar’s dick than work for your shitty company. You still haven’t adopted AI, but somehow you figured out how to automate rejection emails.
-
-Due to the high volume of unsolicited messages, I will be unable to provide individual feedback. I trust this process feels familiar.
-
-I wish you every success in your continued search for someone willing to do three jobs for the salary of one.
+You’re “not ready for AI,” but you automated rejection emails. So did I.
 
 Kind regards,<br>
 **[First Name]**<br>
 Senior Vice President of Not Being Interested
 
-*This is an automated response. Please do not reply.*
+*Please do not reply.*
 
 </details>
 
