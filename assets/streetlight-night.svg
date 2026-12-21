@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title">
-  <title id="title">A woman clings to a pole as lights pass along a road at night</title>
+  <title id="title">A woman clings to a pole at night. Three police units close in on the mini-map.</title>
   <style>
     .pass {transform:translateX(-570px)}
     @keyframes lamp { 0%,100% {opacity:.25} 40% {opacity:.95} 51% {opacity:.65} 68% {opacity:.85} }
@@ -51,7 +51,16 @@
     #lids .lid {stroke:#230e1d;stroke-width:4;stroke-linejoin:round}
     #tail {transform-origin:216px 155px}
     #tips {transform-origin:300px 406px}
+    @keyframes patrol {
+      0% {transform:translate(var(--start));opacity:0}
+      7%,82% {opacity:1}
+      42% {transform:translate(var(--turn))}
+      90%,100% {transform:translate(var(--end));opacity:0}
+    }
+    @keyframes lights {50% {color:var(--flash)}}
+    .unit {transform:translate(var(--turn));color:var(--base)}
     @media (prefers-reduced-motion:no-preference) {
+      .unit {animation:patrol 8s linear infinite, lights 1.2s ease-in-out infinite}
       #tail {animation:breeze 5.6s ease-in-out infinite}
       #tips {animation:flutter 5.6s ease-in-out infinite}
       @supports (d:path("M0 0")) {
@@ -169,4 +178,45 @@
   <g transform="translate(2211 500) scale(0.48)"><use class="dust" opacity="0" style="animation-delay:-5s" xlink:href="#speck"/></g>
   <g transform="translate(2145 728) scale(0.65)"><use class="dust" opacity="0" style="animation-delay:-3s" xlink:href="#speck"/></g>
   <g transform="translate(140 315) scale(1.3)"><use class="dust" opacity="0" style="animation-delay:-4.4s" xlink:href="#speck"/></g>
+  <g transform="translate(36 456)">
+    <defs>
+      <clipPath id="radar"><rect width="400" height="224" rx="21"/></clipPath>
+      <linearGradient id="gps" x2="0" y2="1">
+        <stop offset=".63" stop-color="#ff649f"/>
+        <stop offset="1" stop-color="#ff649f" stop-opacity="0"/>
+      </linearGradient>
+      <g id="blip" fill="currentColor">
+        <circle r="19" opacity=".32"/>
+        <circle r="11" stroke="#171725" stroke-width="3"/>
+        <circle r="4" fill="white"/>
+      </g>
+    </defs>
+    <g clip-path="url(#radar)">
+      <g opacity=".86">
+        <rect width="400" height="224" fill="#797a7d"/>
+        <path fill="#467984" d="M288 0H400V224H353L305 149Q281 116 285 77Z"/>
+        <path fill="#538b98" d="M299 0L295 75Q290 115 318 149L369 224H353L305 149Q281 116 285 77L288 0Z"/>
+        <path fill="#9e9c95" d="M-5 72H400V96H-5ZM65 0H84L-3 167H-5V120ZM236 0H249L307 224H278ZM123 0H139L87 224H49Z"/>
+        <path fill="#b9b6ae" d="M35 32H260V42H30ZM-5 159H164V191H-5ZM173 0H195L239 225H164L175 105Q178 79 158 57L104 0H125L172 39Z"/>
+        <path fill="none" stroke="#b9b6ae" stroke-width="16" stroke-linejoin="round" d="M38 179H129L157 84H365"/>
+        <path fill="#b9b6ae" d="M0 72H280V96H0Z"/>
+        <path fill="#92928e" d="M306 75H400V93H312Z"/>
+        <path fill="#817f7d" d="M191 104H198L211 225H192Z"/>
+        <path fill="#62676a" d="M97 107H136L125 145H82ZM216 51H240L244 65H219ZM40 108H66L54 132H27Z"/>
+      </g>
+      <path fill="url(#gps)" d="M106 0H120L180 50Q196 63 200 88L214 170H186L183 91Q182 70 170 58Z"/>
+      <use class="unit" xlink:href="#blip" style="--start:8px,175px;--turn:80px,175px;--end:158px,175px;--base:#ff354b;--flash:#398fff"/>
+      <use class="unit" xlink:href="#blip" style="--start:397px,84px;--turn:292px,84px;--end:231px,84px;--base:#398fff;--flash:#ff354b"/>
+      <use class="unit" xlink:href="#blip" style="--start:152px,5px;--turn:187px,84px;--end:195px,133px;--base:#ff354b;--flash:#398fff"/>
+      <circle cx="200" cy="174" r="15" fill="#141418" stroke="#eeeeef" stroke-opacity=".6" stroke-width="1.5"/>
+      <path d="M200 163 208 181 200 177 192 181Z" fill="white"/>
+    </g>
+    <rect width="400" height="224" rx="21" fill="none" stroke="white" stroke-opacity=".36" stroke-width="2"/>
+    <circle cx="111" r="10" fill="#ff649f" stroke="#401126" stroke-width="2"/>
+    <circle cx="266" cy="224" r="13" fill="#101014"/>
+    <g font-family="Arial,sans-serif" font-weight="bold" fill="white">
+      <text x="266" y="231" font-size="19" text-anchor="middle">N</text>
+      <text x="14" y="35" font-size="24" stroke="#17171a" stroke-width="3.5" paint-order="stroke">0.76 mi</text>
+    </g>
+  </g>
 </svg>

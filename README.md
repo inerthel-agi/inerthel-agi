@@ -1,4 +1,27 @@
-![A woman in a red plaid shirt holding onto a streetlight at night](assets/streetlight-night.svg)
+![A woman clings to a streetlight at night. Three police units close in on the mini-map.](assets/streetlight-night.svg)
+
+<details>
+<summary><strong>VCPD Dispatch</strong> · Choose your escape route</summary>
+
+Three units are closing in. There’s a recruiter in the passenger seat of each car.
+
+<details>
+<summary>Take the bridge</summary>
+
+**BUSTED**<br>
+You hit traffic. The recruiter rolls down his window. “Got a minute for a quick call?”
+
+</details>
+
+<details>
+<summary>Follow the pink route</summary>
+
+**WANTED LEVEL CLEARED**<br>
+You ask for the salary range. All three units go silent.
+
+</details>
+
+</details>
 
 <picture>
   <source media="(max-width: 760px)" srcset="assets/recruiter-mobile.svg">
