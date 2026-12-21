@@ -55,6 +55,10 @@
   #return { float:right; padding:8px }
   #photos button { display:block; width:100%; min-height:40px; color:#ffb1ba }
   #storageStatus { color:#ffe090; font-size:14px }
+  #transfer { display:flex; gap:8px }
+  #transfer button { flex:1; padding:11px 6px; border-radius:9px; background:#39324e; font-weight:600 }
+  #transfer button:disabled { opacity:.5; cursor:default }
+  #album small { display:block; margin-top:10px; color:#d5cfe3 }
   #photos { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; clear:both }
   #photos img { width:100%; aspect-ratio:1; object-fit:cover }
   #photos a { position:relative; display:block }
@@ -129,6 +133,12 @@
 <dialog id="album" aria-label="Photos">
   <button id="return">Close ×</button>
   <p>My photos · Tap to download</p>
+  <div id="transfer">
+    <button id="exportPhotos" disabled>Export album</button>
+    <button id="importPhotos" disabled>Import album</button>
+    <input id="albumFile" type="file" accept=".json,application/json" hidden>
+  </div>
+  <small>Send the exported file to your other device, then import it there. Existing photos stay in place.</small>
   <p id="storageStatus" role="status">Loading photos…</p>
   <div id="photos"></div>
 </dialog>
@@ -253,6 +263,8 @@
     const count = album.childElementCount;
     get('browse').firstElementChild.textContent = 'Gallery (' + count + '/32)';
     get('take').disabled = count >= 32;
+    get('exportPhotos').disabled = !count;
+    get('importPhotos').disabled = !db;
     get('storageStatus').textContent = album.querySelector('[data-temporary]') || !db
       ? 'Storage unavailable. Download temporary photos before refreshing.'
       : count === 32 ? 'Gallery full. Delete a photo to make room.'
@@ -301,6 +313,64 @@
     };
   }
   try { loadAlbum(); } catch { updateAlbum(); }
+  get('exportPhotos').onclick = () => {
+    const photos = Array.from(album.querySelectorAll('img'), img => img.src).reverse();
+    const file = new Blob([JSON.stringify({format:'ifruit-v1', photos})], {type:'application/json'});
+    const link = document.createElement('a');
+    link.download = 'ifruit-' + new Date().toISOString().slice(0,10) + '.json';
+    link.href = URL.createObjectURL(file);
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+  };
+  get('importPhotos').onclick = () => get('albumFile').click();
+  get('albumFile').onchange = async event => {
+    const file = event.target.files[0];
+    if (!file) return;
+    event.target.value = '';
+    const status = get('storageStatus');
+    get('importPhotos').disabled = true;
+    status.textContent = 'Checking album…';
+    try {
+      if (file.size > 64 * 1024 * 1024) throw Error();
+      const {format,photos} = JSON.parse(await file.text());
+      if (format !== 'ifruit-v1' || !Array.isArray(photos) || !photos.length || photos.length > 32) throw Error();
+      const existing = new Set(Array.from(album.querySelectorAll('img'), img => img.src));
+      const incoming = [...new Set(photos)].filter(url => !existing.has(url));
+      for (const url of incoming) {
+        if (typeof url !== 'string' || url.length > 2000000 || !url.startsWith('data:image/jpeg;base64,/9j/')) throw Error();
+        const img = new Image();
+        img.src = url;
+        await img.decode();
+        if (img.naturalWidth !== 900 || img.naturalHeight !== 900) throw Error();
+      }
+      if (!incoming.length) {
+        status.textContent = 'All photos are already in your gallery.';
+        return;
+      }
+      const tx = db.transaction('photos', 'readwrite');
+      const store = tx.objectStore('photos');
+      const count = store.count();
+      const writes = [];
+      count.onsuccess = () => {
+        if (Math.max(count.result, album.childElementCount) + incoming.length > 32) return;
+        for (const url of incoming) writes.push(store.add({url}));
+      };
+      await new Promise((resolve,reject) => {
+        tx.oncomplete = resolve;
+        tx.onabort = reject;
+      });
+      if (!writes.length) {
+        status.textContent = 'Not enough space for this album (32 photos max). Nothing imported.';
+        return;
+      }
+      writes.forEach((request,i) => addPhoto(incoming[i],request.result));
+      status.textContent = 'Photos imported: ' + writes.length + '. Duplicates skipped: ' + (photos.length - writes.length) + '.';
+    } catch (error) {
+      status.textContent = 'Import failed. Check the iFruit file and available storage.';
+    } finally {
+      get('importPhotos').disabled = !db;
+    }
+  };
   function savePhoto(url) {
     if (!db) return addPhoto(url);
     get('take').disabled = true;
