@@ -61,7 +61,9 @@ Senior Vice President of Not Being Interested
 
 <details>
 <summary>Camera</summary>
-<p id="selfie" align="center"><img src="assets/phone/selfie.svg" width="810" alt="Three iFruit selfies under a streetlight. She winks with a peace sign, salutes, then makes a call-me gesture."><br>
+<!-- Reserve space for GitHub's sticky header when the same fragment is clicked again. -->
+<p id="selfie"><br><br></p>
+<p align="center"><img src="assets/phone/selfie.svg" width="810" alt="Three iFruit selfies under a streetlight. She winks with a peace sign, salutes, then makes a call-me gesture."><br>
 <a href="assets/streetlight.png">Original photo</a></p>
 </details>
 <details>
