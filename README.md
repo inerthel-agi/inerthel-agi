@@ -53,12 +53,17 @@ Senior Vice President of Not Being Interested
 <summary><strong>iFruit</strong> · 3 notifications</summary>
 <p align="center" id="phone">
 <a href="#user-content-inbox" title="iFruit · Open notifications"><img align="middle" src="assets/phone/lock.svg#app-screen" width="240" alt="iFruit · Open notifications"></a><br>
-<a href="#user-content-whatup" title="WhatUp"><img align="middle" src="assets/phone/lock.svg#app-whatup" width="72" alt="WhatUp"></a><a href="mailto:contact@inerthel.com" title="Email inerthel"><img align="middle" src="assets/phone/lock.svg#app-mail" width="48" alt="Email inerthel"></a><a href="assets/streetlight.png" title="View banner photo"><img align="middle" src="assets/phone/lock.svg#app-camera" width="48" alt="View banner photo"></a><a href="https://www.twitch.tv/inerthel" title="Twitch"><img align="middle" src="assets/phone/lock.svg#app-twitch" width="72" alt="Twitch"></a><br>
+<a href="#user-content-whatup" title="WhatUp"><img align="middle" src="assets/phone/lock.svg#app-whatup" width="72" alt="WhatUp"></a><a href="mailto:contact@inerthel.com" title="Email inerthel"><img align="middle" src="assets/phone/lock.svg#app-mail" width="48" alt="Email inerthel"></a><a href="#user-content-selfie" title="Open selfie camera"><img align="middle" src="assets/phone/lock.svg#app-camera" width="48" alt="Open selfie camera"></a><a href="https://www.twitch.tv/inerthel" title="Twitch"><img align="middle" src="assets/phone/lock.svg#app-twitch" width="72" alt="Twitch"></a><br>
 <a href="assets/vice-city.jpg" title="View Vice City photo"><img align="middle" src="assets/phone/lock.svg#app-gallery" width="72" alt="View Vice City photo"></a><a href="#user-content-buckme" title="BuckMe"><img align="middle" src="assets/phone/lock.svg#app-buckme" width="48" alt="BuckMe"></a><a href="#user-content-linkedin" title="LinkedIn"><img align="middle" src="assets/phone/lock.svg#app-linkedin" width="48" alt="LinkedIn"></a><a href="https://inerthel.com" title="Portfolio"><img align="middle" src="assets/phone/lock.svg#app-internet" width="72" alt="Portfolio"></a><br>
 <a href="#user-content-dispatch" title="VCPD Dispatch"><img align="middle" src="assets/phone/lock.svg#app-dispatch" width="72" alt="VCPD Dispatch"></a><a href="#user-content-stats" title="Player stats"><img align="middle" src="assets/phone/lock.svg#app-stats" width="48" alt="Player stats"></a><a href="https://www.youtube.com/@inerthel" title="YouTube"><img align="middle" src="assets/phone/lock.svg#app-youtube" width="120" alt="YouTube"></a><br>
 <a href="#user-content-phone" title="Home"><img align="middle" src="assets/phone/lock.svg#app-bottom" width="240" alt="Home"></a>
 </p>
 
+<details>
+<summary>Camera</summary>
+<p id="selfie" align="center"><img src="assets/phone/selfie.svg" width="810" alt="Three iFruit selfies under a streetlight. She winks with a peace sign, salutes, then makes a call-me gesture."><br>
+<a href="assets/streetlight.png">Original photo</a></p>
+</details>
 <details>
 <summary>Inbox</summary>
 <p id="inbox"><strong>3 notifications</strong></p>
