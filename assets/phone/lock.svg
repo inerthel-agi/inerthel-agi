@@ -13,7 +13,9 @@
   <view id="app-stats" viewBox="96 310 64 64"/>
   <view id="app-youtube" viewBox="160 310 160 64"/>
   <view id="app-bottom" viewBox="0 374 320 226"/>
+  <view id="interactive" viewBox="0 0 320 600"/>
   <style>
+    #interactive:target ~ g #ring, #interactive:target ~ g #labels, #interactive:target ~ g rect[y="477"] {display:none}
     text {font-family:Arial,sans-serif;fill:white}
     @keyframes select {
       0%,30%,100% {transform:translate(0,0)}

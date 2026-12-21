@@ -53,16 +53,11 @@ Senior Vice President of Not Being Interested
 <p><img src="assets/player-stats.svg" alt="inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%."></p>
 
 <details>
-<summary><strong>iFruit</strong> · 3 notifications</summary>
-<p id="phone"><br><br></p>
+<summary><strong>iFruit</strong> · Open phone</summary>
 <p align="center">
-<a href="#user-content-inbox" title="iFruit · Open notifications"><img align="middle" src="assets/phone/lock.svg#app-screen" width="240" alt="iFruit · Open notifications"></a><br>
-<a href="#user-content-whatup" title="WhatUp"><img align="middle" src="assets/phone/lock.svg#app-whatup" width="72" alt="WhatUp"></a><a href="#user-content-mail" title="Show email address"><img align="middle" src="assets/phone/lock.svg#app-mail" width="48" alt="Show email address"></a><a href="#user-content-selfie" title="Open selfie camera"><img align="middle" src="assets/phone/lock.svg#app-camera" width="48" alt="Open selfie camera"></a><a href="https://www.twitch.tv/inerthel" title="Twitch"><img align="middle" src="assets/phone/lock.svg#app-twitch" width="72" alt="Twitch"></a><br>
-<a href="assets/vice-city.jpg" title="View Vice City photo"><img align="middle" src="assets/phone/lock.svg#app-gallery" width="72" alt="View Vice City photo"></a><a href="#user-content-buckme" title="BuckMe"><img align="middle" src="assets/phone/lock.svg#app-buckme" width="48" alt="BuckMe"></a><a href="#user-content-linkedin" title="LinkedIn"><img align="middle" src="assets/phone/lock.svg#app-linkedin" width="48" alt="LinkedIn"></a><a href="https://inerthel.com" title="Portfolio"><img align="middle" src="assets/phone/lock.svg#app-internet" width="72" alt="Portfolio"></a><br>
-<a href="#user-content-dispatch" title="VCPD Dispatch"><img align="middle" src="assets/phone/lock.svg#app-dispatch" width="72" alt="VCPD Dispatch"></a><a href="#user-content-stats" title="Player stats"><img align="middle" src="assets/phone/lock.svg#app-stats" width="48" alt="Player stats"></a><a href="https://www.youtube.com/@inerthel" title="YouTube"><img align="middle" src="assets/phone/lock.svg#app-youtube" width="120" alt="YouTube"></a><br>
-<a href="#user-content-phone" title="Home"><img align="middle" src="assets/phone/lock.svg#app-bottom" width="240" alt="Home"></a>
+  <a href="https://inerthel-agi.github.io/inerthel-agi/"><img src="assets/phone/lock.svg" width="240" alt="Launch interactive iFruit"></a><br>
+  <a href="https://inerthel-agi.github.io/inerthel-agi/">Launch iFruit</a>
 </p>
-
 <details>
 <summary>Mail</summary>
 <p id="mail"><br><br></p>
