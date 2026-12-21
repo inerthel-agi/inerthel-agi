@@ -52,10 +52,12 @@
   kbd { background:white;color:#111; font:bold .83em Arial; text-shadow:none; padding:3px; border-radius:6px; min-width:1.75em; box-shadow:0 0 3px black }
   #album { padding:18px; border:none; background:#171525; color:white; border-radius:16px; width:min(92vw,480px); max-height:80dvh }
   #album::backdrop { background:#080812bc }
-  #album button { float:right; padding:8px }
+  #return { float:right; padding:8px }
+  #photos button { display:block; width:100%; min-height:40px; color:#ffb1ba }
+  #storageStatus { color:#ffe090; font-size:14px }
   #photos { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; clear:both }
   #photos img { width:100%; aspect-ratio:1; object-fit:cover }
-  #photos a { position:relative }
+  #photos a { position:relative; display:block }
   #photos a::after { content:"↓"; position:absolute;right:4px;bottom:6px;background:#000a;border-radius:20px;padding:2px 7px }
   @media (max-aspect-ratio: 1/1) {
     #camera[open] { align-content:center; gap:2dvh }
@@ -88,7 +90,7 @@
     <section id="messages" hidden><p><strong>Lucia</strong><br>You lose the cops yet?</p><p><strong>Jason</strong><br>Yeah. Asked for the salary range.</p></section>
     <section id="mail" hidden><p>contact@inerthel.com</p><button id="copy">Copy email</button></section>
     <section id="twitch" hidden><h2>Inerthel</h2><a href="https://www.twitch.tv/inerthel" target="_blank" rel="noopener">Open Twitch ↗</a></section>
-    <section id="gallery" hidden><img src="assets/vice-city.jpg" alt="Vice City"><img src="assets/streetlight-night.svg" alt="Streetlight"><button data-app="camera">View selfies</button></section>
+    <section id="gallery" hidden><img src="assets/vice-city.jpg" alt="Vice City"><img src="assets/streetlight-night.svg" alt="Streetlight"><button id="savedPhotos">My photos</button><button data-app="camera">View selfies</button></section>
     <section id="bank" hidden><h2>−$200.00</h2><p>Employment income · +$0.00</p><p>AI subscriptions · −$200.00</p></section>
     <section id="linkedin" hidden><h2>403 · Access denied</h2><p>You need 10 years of experience to open this entry-level message.</p></section>
     <section id="internet" hidden><h2>inerthel.com</h2><a href="https://inerthel.com" target="_blank" rel="noopener">Visit portfolio ↗</a></section>
@@ -114,7 +116,7 @@
       <button value="Lucia" aria-pressed="false">Lucia</button>
       <button value="Trio" aria-pressed="false">Trio</button>
     </div>
-    <button id="take">Take photo <kbd>R2</kbd></button>
+    <button id="take" disabled>Take photo <kbd>R2</kbd></button>
     <button id="light"><span>Light off</span> <kbd>L1</kbd></button>
     <button id="partner" aria-pressed="false"><span>Partner pose</span> <kbd>L3</kbd></button>
     <button id="flip"><span>Rear camera</span> <kbd>R3</kbd></button>
@@ -126,7 +128,8 @@
 </dialog>
 <dialog id="album" aria-label="Photos">
   <button id="return">Close ×</button>
-  <p>Session gallery · Tap a photo to save</p>
+  <p>My photos · Tap to download</p>
+  <p id="storageStatus" role="status">Loading photos…</p>
   <div id="photos"></div>
 </dialog>
 <script>
@@ -243,7 +246,75 @@
   get('light').onclick = () => { light = !light; preview(); };
   get('leave').onclick = () => get('camera').close();
   get('return').onclick = () => get('album').close();
-  get('browse').onclick = () => get('album').showModal();
+  get('savedPhotos').onclick = get('browse').onclick = () => get('album').showModal();
+  const album = get('photos');
+  let db;
+  function updateAlbum() {
+    const count = album.childElementCount;
+    get('browse').firstElementChild.textContent = 'Gallery (' + count + '/32)';
+    get('take').disabled = count >= 32;
+    get('storageStatus').textContent = album.querySelector('[data-temporary]') || !db
+      ? 'Storage unavailable. Download temporary photos before refreshing.'
+      : count === 32 ? 'Gallery full. Delete a photo to make room.'
+      : count ? 'Saved in this browser only.' : 'No photos yet.';
+  }
+  function addPhoto(url, id) {
+    const item = document.createElement('div');
+    const link = document.createElement('a');
+    const number = id ?? 'temp-' + Date.now();
+    link.download = 'ifruit-' + number + '.jpg';
+    link.href = url;
+    const photo = new Image();
+    photo.src = url;
+    photo.alt = 'Download photo ' + number;
+    link.append(photo);
+    const remove = document.createElement('button');
+    if (id == null) item.dataset.temporary = '';
+    remove.textContent = id == null ? 'Delete (temporary)' : 'Delete';
+    remove.onclick = () => {
+      if (!confirm('Delete this photo from this browser?')) return;
+      const finish = () => { item.remove(); updateAlbum(); };
+      if (id == null) return finish();
+      const tx = db.transaction('photos', 'readwrite');
+      tx.objectStore('photos').delete(id);
+      tx.oncomplete = finish;
+      tx.onabort = () => { get('storageStatus').textContent = 'Could not delete the photo. Try again.'; };
+    };
+    item.append(link, remove);
+    album.prepend(item);
+    updateAlbum();
+  }
+  function loadAlbum() {
+    const request = indexedDB.open('ifruit-photos', 1);
+    request.onupgradeneeded = () => request.result.createObjectStore('photos', {keyPath:'id', autoIncrement:true});
+    request.onerror = () => updateAlbum();
+    request.onsuccess = () => {
+      const read = request.result.transaction('photos').objectStore('photos').getAll();
+      read.onsuccess = () => {
+        db = request.result;
+        for (const {url,id} of read.result) {
+          if (typeof url === 'string' && url.startsWith('data:image/jpeg;base64,')) addPhoto(url,id);
+        }
+        updateAlbum();
+      };
+      read.onerror = () => updateAlbum();
+    };
+  }
+  try { loadAlbum(); } catch { updateAlbum(); }
+  function savePhoto(url) {
+    if (!db) return addPhoto(url);
+    get('take').disabled = true;
+    get('storageStatus').textContent = 'Saving…';
+    const tx = db.transaction('photos', 'readwrite');
+    const store = tx.objectStore('photos');
+    const count = store.count();
+    let write;
+    count.onsuccess = () => {
+      if (count.result < 32) write = store.add({url});
+    };
+    tx.oncomplete = () => addPhoto(url, write?.result);
+    tx.onabort = () => addPhoto(url);
+  }
   get('take').onclick = () => {
     const image = get('shot');
     if (!image.complete || !image.naturalWidth) return;
@@ -253,17 +324,7 @@
     const size = Math.min(image.naturalWidth,image.naturalHeight);
     ctx.filter = image.style.filter || 'none';
     ctx.drawImage(image,(image.naturalWidth-size)/2,(image.naturalHeight-size)/2,size,size,0,0,900,900);
-    const link = document.createElement('a');
-    const count = get('photos').childElementCount + 1;
-    link.download = 'ifruit-' + count + '.jpg';
-    link.href = canvas.toDataURL('image/jpeg',.92);
-    const photo = new Image();
-    photo.src = link.href;
-    photo.alt = 'Save photo ' + count;
-    link.append(photo);
-    get('photos').prepend(link);
-    get('browse').firstElementChild.textContent = 'Gallery (' + count + '/32)';
-    get('take').disabled = count >= 32;
+    savePhoto(canvas.toDataURL('image/jpeg',.92));
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
       image.animate([{opacity:.25},{opacity:1}],220);
   };
