@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="592" viewBox="0 0 640 296" role="img" aria-labelledby="title">
+  <title id="title">inerthel’s player stats</title>
+  <style>
+    text { font-family: Arial, sans-serif; font-size: 19px; font-weight: 600; fill: #fff }
+    .value { text-anchor: end; font-variant-numeric: tabular-nums }
+    .icon { fill: none; stroke: #f3ebff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+    @keyframes fill {
+      0% { transform: scaleX(0) }
+      13%, 96% { transform: scaleX(1) }
+      100% { transform: scaleX(0) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .bar { animation: fill 10s cubic-bezier(.24,.74,.24,1) infinite backwards }
+    }
+  </style>
+  <defs>
+    <clipPath id="segments">
+      <path d="M0 0h46v13H0zm50 0h46v13H50zm50 0h46v13h-46zm50 0h46v13h-46zm50 0h46v13h-46z"/>
+    </clipPath>
+    <rect id="track" width="246" height="13" fill="#484357"/>
+  </defs>
+  <rect width="640" height="296" fill="#17191e"/>
+  <text x="23" y="51" style="font:italic 900 40px 'Arial Black',Arial,sans-serif;letter-spacing:-2px">inerthel</text>
+  <text x="207" y="47" style="font-size:13px;letter-spacing:3px;fill:#ffd0dd">PLAYER STATS</text>
+  <path stroke="#ff92ad" stroke-width="2" d="M0 72H640"/>
+  <g transform="translate(24 101)">
+    <path class="icon" d="M4 13H2V9l3-6h12l3 6v4h-2M6 13h10M3 8h16M2 13v4h3v-4m12 0v4h3v-4M5 11h2m8 0h2" transform="translate(0 -10)"/>
+    <text x="34" y="7">GTA Modding</text>
+    <g transform="translate(230 -6)" clip-path="url(#segments)">
+      <use xlink:href="#track"/><rect class="bar" width="246" height="13" fill="#5be4c4"/>
+    </g>
+    <text class="value" x="590" y="7">100%</text>
+  </g>
+  <g transform="translate(24 142)">
+    <path class="icon" d="M4-7h14V7H4ZM9-2h4v4H9ZM8-10v3m6-3v3M8 7v3m6-3v3M1-3h3M1 3h3m14-6h3m-3 6h3"/>
+    <text x="34" y="7">AI Dependency</text>
+    <g transform="translate(230 -6)" clip-path="url(#segments)">
+      <use xlink:href="#track"/><rect class="bar" width="234" height="13" fill="#5be4c4" style="animation-delay:.15s"/>
+    </g>
+    <text class="value" x="590" y="7">95%</text>
+  </g>
+  <g transform="translate(24 183)">
+    <path class="icon" d="M2 7l7-7 4 4 7-11m-7 0h7v7"/>
+    <text x="34" y="7">Scope Creep</text>
+    <g transform="translate(230 -6)" clip-path="url(#segments)">
+      <use xlink:href="#track"/><rect class="bar" width="191" height="13" fill="#5be4c4" style="animation-delay:.3s"/>
+    </g>
+    <text class="value" x="590" y="7">78%</text>
+  </g>
+  <g transform="translate(24 224)">
+    <path class="icon" d="M2-5h18V8H2ZM7-5v-4h8v4M2-1l9 3 9-3M11 1v3"/>
+    <text x="34" y="7">Corporate Loyalty</text>
+    <use xlink:href="#track" transform="translate(230 -6)" clip-path="url(#segments)"/>
+    <text class="value" x="590" y="7">0%</text>
+  </g>
+  <g transform="translate(24 265)">
+    <path class="icon" d="M11-9a9 9 0 1 0 .01 0M11-5v6l4 2"/>
+    <text x="34" y="7">Recruiter Patience</text>
+    <use xlink:href="#track" transform="translate(230 -6)" clip-path="url(#segments)"/>
+    <g transform="translate(230 -6)">
+      <rect class="bar" x="-3" width="3" height="13" fill="#ff8199" style="animation-delay:.6s"/>
+    </g>
+    <text class="value" x="590" y="7" style="fill:#ff8199">−1%</text>
+  </g>
+</svg>

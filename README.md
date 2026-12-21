@@ -30,4 +30,6 @@ Senior Vice President of Not Being Interested
 
 </details>
 
+![inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%.](assets/player-stats.svg)
+
 [![A jet flies behind the Vice City sign as its letters light up at sunset in Grand Theft Auto VI.](assets/vice-city.svg)](https://www.rockstargames.com/VI/media/screenshots)
