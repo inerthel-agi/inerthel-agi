@@ -34,7 +34,7 @@
   #keys button[aria-pressed="true"]:enabled kbd { background:#ffe090 }
   #keys button:enabled:hover { color:#ffe090 }
   #partners:not([hidden]) { display:flex; grid-column:1/-1; padding:3px; background:#0b0b16bc; border-radius:12px; margin-bottom:6px }
-  #keys #partners button { flex:1; justify-content:center; padding:0 12px; background:transparent; border-radius:9px }
+  #keys #partners button { flex:1; justify-content:center; padding:0 8px; background:transparent; border-radius:9px }
   #keys #partners button[aria-pressed="true"] { color:#211722; background:#ffe090; text-shadow:none }
   @media (max-height: 380px) and (orientation: landscape) {
     #keys button { min-height:9dvh }
@@ -97,6 +97,7 @@
     <div id="partners" role="group" aria-label="Selfie partner" hidden>
       <button value="Jason" aria-pressed="true">Jason</button>
       <button value="Lucia" aria-pressed="false">Lucia</button>
+      <button value="Trio" aria-pressed="false">Trio</button>
     </div>
     <button id="take">Take photo <kbd>R2</kbd></button>
     <button id="light"><span>Light off</span> <kbd>L1</kbd></button>
@@ -149,12 +150,13 @@
   get('home').onclick = get('close').onclick = home;
   const poses = ['peace','salute','call'];
   let pose = 0, wink = false, rear = false, light = false;
-  let partner = false, guest = 'Jason', duoPose = 0;
+  let partner = false, guest = 'Jason', groupPose = 0;
   function preview() {
     const frame = wink ? 'winkShot' : poses[pose];
-    const selfie = partner ? 'assets/phone/' + guest.toLowerCase() + '-' + (duoPose+1) + '.jpg' : 'assets/phone/selfie.svg#' + frame;
+    const selfie = partner ? 'assets/phone/' + guest.toLowerCase() + '-' + (groupPose+1) + '.jpg' : 'assets/phone/selfie.svg#' + frame;
     get('scene').src = get('shot').src = rear ? 'assets/vice-city.jpg' : selfie;
-    get('shot').alt = rear ? 'Vice City' : partner ? 'Selfie with ' + guest : 'Solo selfie';
+    const names = guest === 'Trio' ? 'Jason and Lucia' : guest;
+    get('shot').alt = rear ? 'Vice City' : partner ? 'Selfie with ' + names : 'Solo selfie';
     get('partners').hidden = !partner || rear;
     get('partner').disabled = rear;
     get('partner').setAttribute('aria-pressed', partner && !rear);
@@ -164,8 +166,8 @@
     get('flip').firstElementChild.textContent = rear ? 'Selfie' : 'Rear camera';
     get('pose').disabled = rear;
     get('expression').disabled = rear;
-    get('pose').firstElementChild.textContent = partner ? guest + ' (' + (duoPose+1) + '/2)' : 'Pose (' + (pose+1) + '/3)';
-    get('expression').firstElementChild.textContent = partner ? (duoPose ? 'Laugh' : 'Wink') : wink ? 'Wink' : 'Expression (' + (pose+1) + '/4)';
+    get('pose').firstElementChild.textContent = partner ? guest + ' (' + (groupPose+1) + '/2)' : 'Pose (' + (pose+1) + '/3)';
+    get('expression').firstElementChild.textContent = partner ? (groupPose ? 'Laugh' : 'Wink') : wink ? 'Wink' : 'Expression (' + (pose+1) + '/4)';
   }
   get('partner').onclick = () => { partner = !partner; preview(); };
   for (const button of get('partners').children) {
@@ -176,7 +178,7 @@
     };
   }
   function changePose(step) {
-    if (partner) duoPose = 1 - duoPose;
+    if (partner) groupPose = 1 - groupPose;
     else {
       pose = (pose + step + poses.length) % poses.length;
       wink = false;
