@@ -31,6 +31,7 @@
   #keys { position:absolute; right:2vw; bottom:max(2dvh,env(safe-area-inset-bottom)); display:grid; gap:2px }
   #keys button { display:flex; justify-content:flex-end; align-items:center; gap:10px; text-transform:uppercase; font:clamp(15px,2.4dvh,24px) Impact,'Arial Narrow',sans-serif; letter-spacing:.6px; min-height:clamp(37px,4.7dvh,52px); text-shadow:0 2px 3px #000,0 0 4px #000 }
   #keys button:disabled { opacity:.45; cursor:default }
+  #keys button[aria-pressed="true"]:enabled kbd { background:#ffe090 }
   #keys button:enabled:hover { color:#ffe090 }
   kbd { background:white;color:#111; font:bold .83em Arial; text-shadow:none; padding:3px; border-radius:6px; min-width:1.75em; box-shadow:0 0 3px black }
   #album { padding:18px; border:none; background:#171525; color:white; border-radius:16px; width:min(92vw,480px); max-height:80dvh }
@@ -88,7 +89,7 @@
   <div id="keys">
     <button id="take">Take photo <kbd>R2</kbd></button>
     <button id="light"><span>Light off</span> <kbd>L1</kbd></button>
-    <button disabled>Partner pose <kbd>L3</kbd></button>
+    <button id="partner" aria-pressed="false"><span>Partner pose</span> <kbd>L3</kbd></button>
     <button id="flip"><span>Rear camera</span> <kbd>R3</kbd></button>
     <button id="pose"><span>Pose</span> <kbd>↕</kbd></button>
     <button id="expression"><span>Expression</span> <kbd>↔</kbd></button>
@@ -137,24 +138,35 @@
   get('home').onclick = get('close').onclick = home;
   const poses = ['peace','salute','call'];
   let pose = 0, wink = false, rear = false, light = false;
+  let partner = false, duoPose = 0;
   function preview() {
     const frame = wink ? 'winkShot' : poses[pose];
-    get('scene').src = get('shot').src = rear ? 'assets/vice-city.jpg' : 'assets/phone/selfie.svg#' + frame;
+    const selfie = partner ? 'assets/phone/jason-' + (duoPose+1) + '.jpg' : 'assets/phone/selfie.svg#' + frame;
+    get('scene').src = get('shot').src = rear ? 'assets/vice-city.jpg' : selfie;
+    get('shot').alt = rear ? 'Vice City' : partner ? 'Selfie with Jason' : 'Solo selfie';
+    get('partner').disabled = rear;
+    get('partner').setAttribute('aria-pressed', partner && !rear);
+    get('partner').firstElementChild.textContent = partner && !rear ? 'Solo pose' : 'Partner pose';
     get('shot').style.filter = light ? 'brightness(1.3)' : '';
     get('light').firstElementChild.textContent = light ? 'Light on' : 'Light off';
     get('flip').firstElementChild.textContent = rear ? 'Selfie' : 'Rear camera';
     get('pose').disabled = rear;
     get('expression').disabled = rear;
-    get('pose').firstElementChild.textContent = 'Pose (' + (pose+1) + '/3)';
-    get('expression').firstElementChild.textContent = wink ? 'Wink' : 'Expression (' + (pose+1) + '/4)';
+    get('pose').firstElementChild.textContent = partner ? 'Jason (' + (duoPose+1) + '/2)' : 'Pose (' + (pose+1) + '/3)';
+    get('expression').firstElementChild.textContent = partner ? (duoPose ? 'Laugh' : 'Wink') : wink ? 'Wink' : 'Expression (' + (pose+1) + '/4)';
   }
+  get('partner').onclick = () => { partner = !partner; preview(); };
   function changePose(step) {
-    pose = (pose + step + poses.length) % poses.length;
-    wink = false;
+    if (partner) duoPose = 1 - duoPose;
+    else {
+      pose = (pose + step + poses.length) % poses.length;
+      wink = false;
+    }
     preview();
   }
   get('pose').onclick = () => changePose(1);
   function changeExpression(step) {
+    if (partner) return changePose(step);
     const next = ((wink ? 3 : pose) + step + 4) % 4;
     wink = next === 3;
     pose = wink ? 0 : next;
