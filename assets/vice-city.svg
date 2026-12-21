@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title">
-  <title id="title">A jet descends behind the Vice City sign as text messages from Lucia and Jason appear.</title>
+  <title id="title">A jet descends behind the Vice City sign. Messages from Lucia and Jason appear above satirical headlines about recruiters.</title>
   <style>
     #motion {display:none}
     @keyframes approach {
@@ -27,7 +27,19 @@
       10%, 65% {opacity:1;transform:translateX(0)}
     }
     @keyframes messages {to {transform:translateY(-800px)}}
+    @keyframes bulletin {
+      0%, 28%, 97%, 100% {transform:translateY(145px)}
+      33%, 93% {transform:translateY(0)}
+    }
+    @keyframes headlines {to {transform:translateY(-576px)}}
+    @keyframes onAir {50% {opacity:.4}}
     @media (prefers-reduced-motion:no-preference) {
+      #news {animation:bulletin 8s ease-in-out infinite}
+      #live {animation:onAir 1.6s ease-in-out infinite}
+      #headlines {
+        animation:headlines 64s steps(8) infinite;
+        animation-delay:random(-56s, 0s, 8s);
+      }
       #sms {animation:receive 8s ease-out infinite}
       #messages {
         animation:messages 32s steps(4) infinite;
@@ -189,4 +201,31 @@
       </g>
     </g>
   </svg>
+  <g id="news" font-family="Arial, sans-serif" font-weight="bold">
+    <path d="M24 632H1256V710H24Z" fill="#060917" opacity=".55"/>
+    <path d="M24 632H1256V704H24Z" fill="#f7f7f9"/>
+    <path d="M24 592H513L501 632H24Z" fill="#111829"/>
+    <path d="M24 592H308L296 632H24Z" fill="#d50d26"/>
+    <text x="44" y="622" fill="white" font-size="27" font-style="italic">BREAKING NEWS</text>
+    <circle id="live" cx="327" cy="612" r="7" fill="#ff3449"/>
+    <text x="345" y="620" fill="white" font-size="22" letter-spacing="2">VICE CITY</text>
+    <path d="M24 632H219L199 704H24Z" fill="#121c35"/>
+    <path d="M24 632H219L209 669H24Z" fill="#cb1028"/>
+    <g fill="white" font-style="italic" text-anchor="middle" font-weight="900">
+      <text x="116" y="662" font-size="33" letter-spacing="-1">WEAZEL</text>
+      <text x="112" y="697" font-size="28" letter-spacing="6">NEWS</text>
+    </g>
+    <svg x="236" y="632" width="1000" height="72" overflow="hidden">
+      <g id="headlines" fill="#111829" font-size="39" letter-spacing="-1">
+        <text y="50">Recruiter reads résumé. Police suspect foul play.</text>
+        <text y="122">“Competitive salary” loses to unemployment.</text>
+        <text y="194">Recruiter ghosts 400 people, posts about empathy.</text>
+        <text y="266">HR calls it a family. Dad just laid off 300.</text>
+        <text y="338">Recruiter demands 5 years of GTA VI experience.</text>
+        <text y="410">Recruiter finds perfect fit. It’s [First Name].</text>
+        <text y="482">Recruiter told to fuck off. Asks for a quick call.</text>
+        <text y="554">Missing salary found on CEO’s third yacht.</text>
+      </g>
+    </svg>
+  </g>
 </svg>
