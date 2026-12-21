@@ -3,7 +3,7 @@
 <details>
 <summary><strong>VCPD Dispatch</strong> · Choose your escape route</summary>
 
-Three units are closing in. There’s a recruiter in the passenger seat of each car.
+<p id="dispatch">Three units are closing in. There’s a recruiter in the passenger seat of each car.</p>
 
 <details>
 <summary>Take the bridge</summary>
@@ -47,39 +47,33 @@ Senior Vice President of Not Being Interested
 
 </details>
 
+<a name="stats"></a>
+
 ![inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%.](assets/player-stats.svg)
 
 <details>
 <summary><strong>iFruit</strong> · 3 notifications</summary>
-<div align="center">
-<p><img src="assets/phone/lock.svg" width="240" alt="iFruit home screen with WhatUp, BuckMe and LinkedIn notifications"></p>
+<p align="center" id="phone">
+<a href="#user-content-inbox" title="iFruit · Open notifications"><img align="middle" src="assets/phone/lock.svg#app-screen" width="240" alt="iFruit · Open notifications"></a><br>
+<a href="#user-content-whatup" title="WhatUp"><img align="middle" src="assets/phone/lock.svg#app-whatup" width="72" alt="WhatUp"></a><a href="mailto:contact@inerthel.com" title="Email inerthel"><img align="middle" src="assets/phone/lock.svg#app-mail" width="48" alt="Email inerthel"></a><a href="assets/streetlight.png" title="View banner photo"><img align="middle" src="assets/phone/lock.svg#app-camera" width="48" alt="View banner photo"></a><a href="https://www.twitch.tv/inerthel" title="Twitch"><img align="middle" src="assets/phone/lock.svg#app-twitch" width="72" alt="Twitch"></a><br>
+<a href="assets/vice-city.jpg" title="View Vice City photo"><img align="middle" src="assets/phone/lock.svg#app-gallery" width="72" alt="View Vice City photo"></a><a href="#user-content-buckme" title="BuckMe"><img align="middle" src="assets/phone/lock.svg#app-buckme" width="48" alt="BuckMe"></a><a href="#user-content-linkedin" title="LinkedIn"><img align="middle" src="assets/phone/lock.svg#app-linkedin" width="48" alt="LinkedIn"></a><a href="https://inerthel.com" title="Portfolio"><img align="middle" src="assets/phone/lock.svg#app-internet" width="72" alt="Portfolio"></a><br>
+<a href="#user-content-dispatch" title="VCPD Dispatch"><img align="middle" src="assets/phone/lock.svg#app-dispatch" width="72" alt="VCPD Dispatch"></a><a href="#user-content-stats" title="Player stats"><img align="middle" src="assets/phone/lock.svg#app-stats" width="48" alt="Player stats"></a><a href="https://www.youtube.com/@inerthel" title="YouTube"><img align="middle" src="assets/phone/lock.svg#app-youtube" width="120" alt="YouTube"></a><br>
+<a href="#user-content-phone" title="Home"><img align="middle" src="assets/phone/lock.svg#app-bottom" width="240" alt="Home"></a>
+</p>
 
 <details>
-<summary><picture><img src="assets/phone/messages.svg" width="280" alt="WhatUp · Messages from Lucia and Jason"></picture></summary>
-<p><strong>Lucia</strong> · You lose the cops yet?<br>
-<strong>Jason</strong> · Yeah. Asked for the salary range.</p>
-</details>
-
-<details>
-<summary><picture><img src="assets/phone/bank.svg" width="280" alt="BuckMe · Direct deposit received"></picture></summary>
-<p><strong>+$0.00</strong> · Employment income<br>
+<summary>Inbox</summary>
+<p id="inbox"><strong>3 notifications</strong></p>
+<p id="whatup"><strong>WhatUp</strong><br>
+Lucia · You lose the cops yet?<br>
+Jason · Yeah. Asked for the salary range.</p>
+<p id="buckme"><strong>BuckMe</strong><br>
+<strong>+$0.00</strong> · Employment income<br>
 <strong>−$200.00</strong> · AI subscriptions<br>
 Available balance <strong>−$200.00</strong></p>
-</details>
-
-<details>
-<summary><picture><img src="assets/phone/linkedin.svg" width="280" alt="LinkedIn · 99+ unread InMails"></picture></summary>
-<p><strong>403 · Access denied</strong><br>
+<p id="linkedin"><strong>LinkedIn · 403 · Access denied</strong><br>
 You need 10 years of experience to open this entry-level message.</p>
 </details>
-
-<p>
-  <a href="mailto:contact@inerthel.com"><img src="assets/phone/mail.svg" width="68" alt="Email inerthel"></a>
-  <a href="https://inerthel.com"><img src="assets/phone/internet.svg" width="68" alt="Visit inerthel.com"></a>
-  <a href="https://www.twitch.tv/inerthel"><img src="assets/phone/twitch.svg" width="68" alt="Twitch"></a>
-  <a href="https://www.youtube.com/@inerthel"><img src="assets/phone/youtube.svg" width="68" alt="YouTube"></a>
-</p>
-</div>
 </details>
 
 [![A jet flies behind the Vice City sign as its letters light up at sunset in Grand Theft Auto VI.](assets/vice-city.svg)](https://www.rockstargames.com/VI/media/screenshots)

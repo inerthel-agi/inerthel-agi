@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="1200" viewBox="0 0 320 600" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 600" role="img" aria-labelledby="title">
   <title id="title">iFruit home screen · WhatUp, BuckMe and LinkedIn notifications</title>
+  <view id="app-screen" viewBox="0 0 320 182"/>
+  <view id="app-whatup" viewBox="0 182 96 64"/>
+  <view id="app-mail" viewBox="96 182 64 64"/>
+  <view id="app-camera" viewBox="160 182 64 64"/>
+  <view id="app-twitch" viewBox="224 182 96 64"/>
+  <view id="app-gallery" viewBox="0 246 96 64"/>
+  <view id="app-buckme" viewBox="96 246 64 64"/>
+  <view id="app-linkedin" viewBox="160 246 64 64"/>
+  <view id="app-internet" viewBox="224 246 96 64"/>
+  <view id="app-dispatch" viewBox="0 310 96 64"/>
+  <view id="app-stats" viewBox="96 310 64 64"/>
+  <view id="app-youtube" viewBox="160 310 160 64"/>
+  <view id="app-bottom" viewBox="0 374 320 226"/>
   <style>
     text {font-family:Arial,sans-serif;fill:white}
     @keyframes select {
@@ -77,19 +90,18 @@
       <path d="M-6 0h.1M0 0h.1M6 0h.1" stroke="white" stroke-linecap="round" stroke-width="3.5"/>
       <use xlink:href="#unread"/>
     </g>
-    <g transform="translate(128 214)">
-      <circle r="23" fill="#24b868"/>
-      <path fill="white" d="M-14-10l6-5 7 8-4 4q2 5 8 8l4-4 8 7-5 6q-8 2-17-7t-7-17Z"/>
+    <g transform="translate(104 190)">
+      <circle cx="24" cy="24" r="23" fill="#318bee"/>
+      <rect x="10" y="13" width="28" height="22" rx="4" fill="white"/><path d="M10 15l14 11 14-11" fill="none" stroke="#318bee" stroke-width="2.5"/>
     </g>
     <g transform="translate(192 214)">
       <circle r="23" fill="#20212b"/><path fill="white" d="M-14-8h6l2-4H5l3 4h6v19h-28Z"/>
       <circle r="7" fill="#25252b"/><circle r="5" fill="#ececec"/>
     </g>
-    <g transform="translate(256 214)">
-      <circle r="23" fill="#2a296d"/>
-      <path stroke="#ff709d" stroke-width="5" stroke-linecap="round" d="M-12-9H7"/>
-      <path stroke="#66e5e9" stroke-width="5" stroke-linecap="round" d="M-12 0H13"/>
-      <path stroke="#b899ff" stroke-width="5" stroke-linecap="round" d="M-12 9H3"/>
+    <g transform="translate(232 190)">
+      <circle cx="24" cy="24" r="23" fill="#9146ff"/>
+<!-- Simple Icons v11 · twitch -->
+      <path fill="white" transform="translate(10 10) scale(1.167)" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/>
     </g>
     <g transform="translate(64 278)">
       <circle r="23" fill="#faf7ff"/><path fill="#fa5976" d="M-15-3H0l-7-13Z"/>
@@ -106,9 +118,9 @@
     <path fill="white" transform="translate(-14 -14) scale(1.167)" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
       <use xlink:href="#unread"/>
     </g>
-    <g transform="translate(256 278)">
-      <circle r="23" fill="#439be3"/><circle cx="-6" cy="-5" r="8" fill="#ffe088"/>
-      <path fill="white" d="M-9 10a6 6 0 0 1 0-12 9 9 0 0 1 17 2 5 5 0 0 1 1 10Z"/>
+    <g transform="translate(232 254)">
+      <circle cx="24" cy="24" r="23" fill="#28a692"/>
+      <g stroke="white" fill="none" stroke-width="2.3"><circle cx="24" cy="24" r="14"/><ellipse cx="24" cy="24" rx="6" ry="14"/><path d="M10 24H38M13 16H35M13 32H35"/></g>
     </g>
     <g transform="translate(64 342)">
       <circle r="23" fill="url(#petal)"/><use xlink:href="#flower"/>
@@ -117,8 +129,10 @@
       <circle r="23" fill="#838492"/><circle r="10" stroke="white" stroke-width="5" fill="none"/>
       <circle r="14" stroke="white" stroke-width="5" stroke-dasharray="5 6" fill="none"/>
     </g>
-    <g transform="translate(192 342)">
-      <circle r="23" fill="#302351"/><path d="M-13 0h26M-8-7v14M-3-13v26M3-6V6M9-9V9" stroke="#ff86c1" stroke-width="3"/>
+    <g transform="translate(168 318)">
+      <circle cx="24" cy="24" r="23" fill="#ff0033"/>
+<!-- Simple Icons v11 · youtube -->
+      <path fill="white" transform="translate(8 8) scale(1.333)" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
     </g>
     <rect x="109" y="477" width="102" height="32" rx="16" fill="#171426" opacity=".75"/>
     <svg x="109" y="477" width="102" height="32" overflow="hidden">
