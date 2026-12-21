@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="1200" viewBox="0 0 320 600" role="img" aria-labelledby="title">
+  <title id="title">iFruit home screen · WhatUp, BuckMe and LinkedIn notifications</title>
+  <style>
+    text {font-family:Arial,sans-serif;fill:white}
+    @keyframes select {
+      0%,30%,100% {transform:translate(0,0)}
+      33%,63% {transform:translate(64px,64px)}
+      66%,96% {transform:translate(128px,64px)}
+    }
+    @keyframes labels {to {transform:translateY(-96px)}}
+    @media (prefers-reduced-motion:no-preference) {
+      #ring {animation:select 9s ease-in-out infinite}
+      #labels {animation:labels 9s steps(3) infinite}
+    }
+  </style>
+  <defs>
+    <linearGradient id="rim" x2=".8" y2="1">
+      <stop stop-color="#f8fafc"/><stop offset=".18" stop-color="#7d869b"/>
+      <stop offset=".49" stop-color="#373d51"/><stop offset=".73" stop-color="#bbc4d0"/><stop offset="1" stop-color="#434858"/>
+    </linearGradient>
+    <linearGradient id="shell" x2=".4" y2="1">
+      <stop stop-color="#737583"/><stop offset=".5" stop-color="#424755"/><stop offset="1" stop-color="#666978"/>
+    </linearGradient>
+    <linearGradient id="wall" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#d47da6"/><stop offset=".34" stop-color="#8875ac"/>
+      <stop offset=".7" stop-color="#436d82"/><stop offset="1" stop-color="#95dbcc"/>
+    </linearGradient>
+    <linearGradient id="orb" x2="1" y2=".6">
+      <stop stop-color="#463763"/><stop offset=".94" stop-color="#65b7ba" stop-opacity=".38"/><stop offset="1" stop-color="#d3fff2" stop-opacity=".72"/>
+    </linearGradient>
+    <linearGradient id="haze" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#f9f9ff" stop-opacity=".63"/>
+    </linearGradient>
+    <linearGradient id="petal" x2=".7" y2="1">
+      <stop stop-color="#1b8baa"/><stop offset="1" stop-color="#fa5c9b"/>
+    </linearGradient>
+    <linearGradient id="cash" x2="1" y2="1">
+      <stop stop-color="#9042df"/><stop offset="1" stop-color="#4517a4"/>
+    </linearGradient>
+    <linearGradient id="chat" x2=".4" y2="1">
+      <stop stop-color="#23d8d1"/><stop offset="1" stop-color="#397bd7"/>
+    </linearGradient>
+    <g id="flower" fill="white">
+      <ellipse cy="-10" rx="2.6" ry="7"/><ellipse cy="10" rx="2.6" ry="7"/>
+      <ellipse cy="-10" rx="2.6" ry="7" transform="rotate(60)"/><ellipse cy="10" rx="2.6" ry="7" transform="rotate(60)"/>
+      <ellipse cy="-10" rx="2.6" ry="7" transform="rotate(-60)"/><ellipse cy="10" rx="2.6" ry="7" transform="rotate(-60)"/>
+    </g>
+    <circle id="unread" cx="-16" cy="-17" r="5.6" fill="#ff374b" stroke="#f8c5c6" stroke-width=".8"/>
+    <clipPath id="screen"><rect x="21" y="46" width="278" height="505" rx="4"/></clipPath>
+  </defs>
+  <path stroke="url(#rim)" stroke-width="8" stroke-linecap="round" d="M7 111v22m0 22v34m306-58v57"/>
+  <rect x="7" y="3" width="306" height="594" rx="43" fill="url(#rim)"/>
+  <rect x="10" y="6" width="300" height="588" rx="41" fill="url(#shell)" stroke="#242634" stroke-width="2"/>
+  <rect x="130" y="23" width="51" height="8" rx="4" fill="#12131c"/>
+  <circle cx="193" cy="27" r="5" fill="#171927"/><circle cx="194" cy="26" r="2" fill="#353858"/>
+  <rect x="144" y="568" width="32" height="8" rx="4" fill="#12131c"/>
+  <g clip-path="url(#screen)">
+    <rect x="21" y="46" width="278" height="505" fill="url(#wall)"/>
+    <path d="M53 37Q228 258 345 266V30Z" fill="url(#haze)"/>
+    <path d="M-12 545Q156 408 312 316V575H-12Z" fill="url(#haze)"/>
+    <circle cx="-94" cy="346" r="268" fill="url(#orb)" stroke="#fff" stroke-opacity=".24" stroke-width="2"/>
+    <path d="M20 46H300V223L126 168Z" fill="#fff" opacity=".06"/>
+    <g font-size="17" font-weight="bold" stroke="#252337" stroke-opacity=".42" stroke-width="1.5" paint-order="stroke">
+      <text x="34" y="72">7:11 pm</text><text x="251" y="72">73°</text>
+    </g>
+    <circle cx="229" cy="60" r="6" fill="#ffe395"/>
+    <path fill="white" d="M226 71a5 5 0 0 1 1-10 7 7 0 0 1 13 3 4 4 0 0 1 0 7Z"/>
+    <rect x="37" y="95" width="246" height="76" rx="15" fill="#171527" opacity=".77"/>
+    <circle cx="58" cy="118" r="11" fill="url(#petal)"/>
+    <use xlink:href="#flower" transform="translate(58 118) scale(.52)"/>
+    <text x="77" y="125" font-size="18" font-weight="bold">Reminders</text>
+    <text x="50" y="153" font-size="14">3 Notifications</text>
+    <g transform="translate(64 214)">
+      <g id="ring"><circle r="28" fill="none" stroke="#101624" stroke-opacity=".4" stroke-width="4"/><circle r="27" fill="none" stroke="white" stroke-width="2"/></g>
+      <circle r="23" fill="url(#chat)"/>
+      <path d="M9 10a14 14 0 1 1 4-5l1 7Z" stroke="white" stroke-width="3" fill="none"/>
+      <path d="M-6 0h.1M0 0h.1M6 0h.1" stroke="white" stroke-linecap="round" stroke-width="3.5"/>
+      <use xlink:href="#unread"/>
+    </g>
+    <g transform="translate(128 214)">
+      <circle r="23" fill="#24b868"/>
+      <path fill="white" d="M-14-10l6-5 7 8-4 4q2 5 8 8l4-4 8 7-5 6q-8 2-17-7t-7-17Z"/>
+    </g>
+    <g transform="translate(192 214)">
+      <circle r="23" fill="#20212b"/><path fill="white" d="M-14-8h6l2-4H5l3 4h6v19h-28Z"/>
+      <circle r="7" fill="#25252b"/><circle r="5" fill="#ececec"/>
+    </g>
+    <g transform="translate(256 214)">
+      <circle r="23" fill="#2a296d"/>
+      <path stroke="#ff709d" stroke-width="5" stroke-linecap="round" d="M-12-9H7"/>
+      <path stroke="#66e5e9" stroke-width="5" stroke-linecap="round" d="M-12 0H13"/>
+      <path stroke="#b899ff" stroke-width="5" stroke-linecap="round" d="M-12 9H3"/>
+    </g>
+    <g transform="translate(64 278)">
+      <circle r="23" fill="#faf7ff"/><path fill="#fa5976" d="M-15-3H0l-7-13Z"/>
+      <path fill="#9363de" d="M-5-16 2-3l8-13Z"/><path fill="#48b3e1" d="M12-13 4 0h15Z"/>
+      <path fill="#53caaa" d="M16 3H1l8 13Z"/><path fill="#fac24b" d="M6 16-2 3l-8 13Z"/><path fill="#f18d54" d="M-12 13-4 0h-15Z"/>
+    </g>
+    <g transform="translate(128 278)">
+      <circle r="23" fill="url(#cash)"/>
+      <path d="M-8-14V3a10 10 0 1 0 10-10A10 10 0 0 0-8 3M-13-3h7M8 3h7" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+      <use xlink:href="#unread"/>
+    </g>
+    <g transform="translate(192 278)">
+      <circle r="23" fill="#0a66c2"/><!-- Simple Icons v11 · linkedin -->
+    <path fill="white" transform="translate(-14 -14) scale(1.167)" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+      <use xlink:href="#unread"/>
+    </g>
+    <g transform="translate(256 278)">
+      <circle r="23" fill="#439be3"/><circle cx="-6" cy="-5" r="8" fill="#ffe088"/>
+      <path fill="white" d="M-9 10a6 6 0 0 1 0-12 9 9 0 0 1 17 2 5 5 0 0 1 1 10Z"/>
+    </g>
+    <g transform="translate(64 342)">
+      <circle r="23" fill="url(#petal)"/><use xlink:href="#flower"/>
+    </g>
+    <g transform="translate(128 342)">
+      <circle r="23" fill="#838492"/><circle r="10" stroke="white" stroke-width="5" fill="none"/>
+      <circle r="14" stroke="white" stroke-width="5" stroke-dasharray="5 6" fill="none"/>
+    </g>
+    <g transform="translate(192 342)">
+      <circle r="23" fill="#302351"/><path d="M-13 0h26M-8-7v14M-3-13v26M3-6V6M9-9V9" stroke="#ff86c1" stroke-width="3"/>
+    </g>
+    <rect x="109" y="477" width="102" height="32" rx="16" fill="#171426" opacity=".75"/>
+    <svg x="109" y="477" width="102" height="32" overflow="hidden">
+      <g id="labels" font-size="15" text-anchor="middle" font-weight="bold">
+        <text x="51" y="22">WhatUp</text>
+        <text x="51" y="54">BuckMe</text>
+        <text x="51" y="86">LinkedIn</text>
+      </g>
+    </svg>
+  </g>
+</svg>

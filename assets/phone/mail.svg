@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="148" viewBox="0 0 68 74" role="img" aria-label="Mail">
+  <style>text { fill: #24292f } @media (prefers-color-scheme: dark) { text { fill: #f0f6fc } }</style>
+  <g transform="translate(10 5)">
+    <circle cx="24" cy="24" r="23" fill="#318bee"/>
+    <rect x="10" y="13" width="28" height="22" rx="4" fill="white"/><path d="M10 15l14 11 14-11" fill="none" stroke="#318bee" stroke-width="2.5"/>
+  </g>
+  <text x="34" y="69" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Mail</text>
+</svg>

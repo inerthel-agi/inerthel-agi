@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="148" viewBox="0 0 68 74" role="img" aria-label="Twitch">
+  <style>text { fill: #24292f } @media (prefers-color-scheme: dark) { text { fill: #f0f6fc } }</style>
+  <g transform="translate(10 5)">
+    <circle cx="24" cy="24" r="23" fill="#9146ff"/>
+<!-- Simple Icons v11 · twitch -->
+    <path fill="white" transform="translate(10 10) scale(1.167)" d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/>
+  </g>
+  <text x="34" y="69" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Twitch</text>
+</svg>

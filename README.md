@@ -49,4 +49,37 @@ Senior Vice President of Not Being Interested
 
 ![inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%.](assets/player-stats.svg)
 
+<details>
+<summary><strong>iFruit</strong> · 3 notifications</summary>
+<div align="center">
+<p><img src="assets/phone/lock.svg" width="240" alt="iFruit home screen with WhatUp, BuckMe and LinkedIn notifications"></p>
+
+<details>
+<summary><img src="assets/phone/messages.svg" width="280" alt="WhatUp · Messages from Lucia and Jason"></summary>
+<p><strong>Lucia</strong> · You lose the cops yet?<br>
+<strong>Jason</strong> · Yeah. Asked for the salary range.</p>
+</details>
+
+<details>
+<summary><img src="assets/phone/bank.svg" width="280" alt="BuckMe · Direct deposit received"></summary>
+<p><strong>+$0.00</strong> · Employment income<br>
+<strong>−$200.00</strong> · AI subscriptions<br>
+Available balance <strong>−$200.00</strong></p>
+</details>
+
+<details>
+<summary><img src="assets/phone/linkedin.svg" width="280" alt="LinkedIn · 99+ unread InMails"></summary>
+<p><strong>403 · Access denied</strong><br>
+You need 10 years of experience to open this entry-level message.</p>
+</details>
+
+<p>
+  <a href="mailto:contact@inerthel.com"><img src="assets/phone/mail.svg" width="68" alt="Email inerthel"></a>
+  <a href="https://inerthel.com"><img src="assets/phone/internet.svg" width="68" alt="Visit inerthel.com"></a>
+  <a href="https://www.twitch.tv/inerthel"><img src="assets/phone/twitch.svg" width="68" alt="Twitch"></a>
+  <a href="https://www.youtube.com/@inerthel"><img src="assets/phone/youtube.svg" width="68" alt="YouTube"></a>
+</p>
+</div>
+</details>
+
 [![A jet flies behind the Vice City sign as its letters light up at sunset in Grand Theft Auto VI.](assets/vice-city.svg)](https://www.rockstargames.com/VI/media/screenshots)

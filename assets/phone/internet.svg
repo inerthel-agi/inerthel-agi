@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="148" viewBox="0 0 68 74" role="img" aria-label="Internet">
+  <style>text { fill: #24292f } @media (prefers-color-scheme: dark) { text { fill: #f0f6fc } }</style>
+  <g transform="translate(10 5)">
+    <circle cx="24" cy="24" r="23" fill="#28a692"/>
+    <g stroke="white" fill="none" stroke-width="2.3"><circle cx="24" cy="24" r="14"/><ellipse cx="24" cy="24" rx="6" ry="14"/><path d="M10 24H38M13 16H35M13 32H35"/></g>
+  </g>
+  <text x="34" y="69" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Internet</text>
+</svg>
