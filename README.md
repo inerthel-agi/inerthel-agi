@@ -55,20 +55,20 @@ Senior Vice President of Not Being Interested
 <p><img src="assets/phone/lock.svg" width="240" alt="iFruit home screen with WhatUp, BuckMe and LinkedIn notifications"></p>
 
 <details>
-<summary><img src="assets/phone/messages.svg" width="280" alt="WhatUp · Messages from Lucia and Jason"></summary>
+<summary><picture><img src="assets/phone/messages.svg" width="280" alt="WhatUp · Messages from Lucia and Jason"></picture></summary>
 <p><strong>Lucia</strong> · You lose the cops yet?<br>
 <strong>Jason</strong> · Yeah. Asked for the salary range.</p>
 </details>
 
 <details>
-<summary><img src="assets/phone/bank.svg" width="280" alt="BuckMe · Direct deposit received"></summary>
+<summary><picture><img src="assets/phone/bank.svg" width="280" alt="BuckMe · Direct deposit received"></picture></summary>
 <p><strong>+$0.00</strong> · Employment income<br>
 <strong>−$200.00</strong> · AI subscriptions<br>
 Available balance <strong>−$200.00</strong></p>
 </details>
 
 <details>
-<summary><img src="assets/phone/linkedin.svg" width="280" alt="LinkedIn · 99+ unread InMails"></summary>
+<summary><picture><img src="assets/phone/linkedin.svg" width="280" alt="LinkedIn · 99+ unread InMails"></picture></summary>
 <p><strong>403 · Access denied</strong><br>
 You need 10 years of experience to open this entry-level message.</p>
 </details>
