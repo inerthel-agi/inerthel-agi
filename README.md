@@ -3,7 +3,9 @@
 <details>
 <summary><strong>VCPD Dispatch</strong> · Choose your escape route</summary>
 
-<p id="dispatch">Three units are closing in. There’s a recruiter in the passenger seat of each car.</p>
+<!-- Reserve space for GitHub's sticky header when the same fragment is clicked again. -->
+<p id="dispatch"><br><br></p>
+<p>Three units are closing in. There’s a recruiter in the passenger seat of each car.</p>
 
 <details>
 <summary>Take the bridge</summary>
@@ -47,11 +49,13 @@ Senior Vice President of Not Being Interested
 
 </details>
 
-<p id="stats"><img src="assets/player-stats.svg" alt="inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%."></p>
+<p id="stats"><br><br></p>
+<p><img src="assets/player-stats.svg" alt="inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%."></p>
 
 <details>
 <summary><strong>iFruit</strong> · 3 notifications</summary>
-<p align="center" id="phone">
+<p id="phone"><br><br></p>
+<p align="center">
 <a href="#user-content-inbox" title="iFruit · Open notifications"><img align="middle" src="assets/phone/lock.svg#app-screen" width="240" alt="iFruit · Open notifications"></a><br>
 <a href="#user-content-whatup" title="WhatUp"><img align="middle" src="assets/phone/lock.svg#app-whatup" width="72" alt="WhatUp"></a><a href="mailto:contact@inerthel.com" title="Email inerthel"><img align="middle" src="assets/phone/lock.svg#app-mail" width="48" alt="Email inerthel"></a><a href="#user-content-selfie" title="Open selfie camera"><img align="middle" src="assets/phone/lock.svg#app-camera" width="48" alt="Open selfie camera"></a><a href="https://www.twitch.tv/inerthel" title="Twitch"><img align="middle" src="assets/phone/lock.svg#app-twitch" width="72" alt="Twitch"></a><br>
 <a href="assets/vice-city.jpg" title="View Vice City photo"><img align="middle" src="assets/phone/lock.svg#app-gallery" width="72" alt="View Vice City photo"></a><a href="#user-content-buckme" title="BuckMe"><img align="middle" src="assets/phone/lock.svg#app-buckme" width="48" alt="BuckMe"></a><a href="#user-content-linkedin" title="LinkedIn"><img align="middle" src="assets/phone/lock.svg#app-linkedin" width="48" alt="LinkedIn"></a><a href="https://inerthel.com" title="Portfolio"><img align="middle" src="assets/phone/lock.svg#app-internet" width="72" alt="Portfolio"></a><br>
@@ -61,22 +65,25 @@ Senior Vice President of Not Being Interested
 
 <details>
 <summary>Camera</summary>
-<!-- Reserve space for GitHub's sticky header when the same fragment is clicked again. -->
 <p id="selfie"><br><br></p>
 <p align="center"><img src="assets/phone/selfie.svg" width="810" alt="Three iFruit selfies under a streetlight. She winks with a peace sign, salutes, then makes a call-me gesture."><br>
 <a href="assets/streetlight.png">Original photo</a></p>
 </details>
 <details>
 <summary>Inbox</summary>
-<p id="inbox"><strong>3 notifications</strong></p>
-<p id="whatup"><strong>WhatUp</strong><br>
+<p id="inbox"><br><br></p>
+<p><strong>3 notifications</strong></p>
+<p id="whatup"><br><br></p>
+<p><strong>WhatUp</strong><br>
 Lucia · You lose the cops yet?<br>
 Jason · Yeah. Asked for the salary range.</p>
-<p id="buckme"><strong>BuckMe</strong><br>
+<p id="buckme"><br><br></p>
+<p><strong>BuckMe</strong><br>
 <strong>+$0.00</strong> · Employment income<br>
 <strong>−$200.00</strong> · AI subscriptions<br>
 Available balance <strong>−$200.00</strong></p>
-<p id="linkedin"><strong>LinkedIn · 403 · Access denied</strong><br>
+<p id="linkedin"><br><br></p>
+<p><strong>LinkedIn · 403 · Access denied</strong><br>
 You need 10 years of experience to open this entry-level message.</p>
 </details>
 </details>
