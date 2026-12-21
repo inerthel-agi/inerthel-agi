@@ -47,9 +47,7 @@ Senior Vice President of Not Being Interested
 
 </details>
 
-<a name="stats"></a>
-
-![inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%.](assets/player-stats.svg)
+<p id="stats"><img src="assets/player-stats.svg" alt="inerthel’s player stats — GTA modding 100%, AI dependency 95%, scope creep 78%, corporate loyalty 0%, recruiter patience −1%."></p>
 
 <details>
 <summary><strong>iFruit</strong> · 3 notifications</summary>
