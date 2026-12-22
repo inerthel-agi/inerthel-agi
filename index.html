@@ -44,10 +44,16 @@
   #keys button[aria-pressed="true"]:enabled kbd { background:#ffe090 }
   #keys button:enabled:hover { color:#ffe090 }
   #partners:not([hidden]) { display:flex; grid-column:1/-1; padding:3px; background:#0b0b16bc; border-radius:12px; margin-bottom:6px }
-  #keys #partners button { flex:1; justify-content:center; padding:0 8px; background:transparent; border-radius:9px }
+  #keys #partners button { flex:1; flex-direction:column; justify-content:center; gap:3px; padding:5px; background:transparent; border-radius:9px; font-size:clamp(11px,1.8dvh,15px) }
+  #partners span { display:flex }
+  #partners img { width:clamp(26px,4.6dvh,40px); border-radius:50%; box-shadow:0 0 0 1px #171321 }
+  #partners img + img { margin-left:-14px }
   #keys #partners button[aria-pressed="true"] { color:#211722; background:#ffe090; text-shadow:none }
   @media (max-height: 380px) and (orientation: landscape) {
     #keys button { min-height:9dvh }
+  }
+  @media (max-height: 450px) and (orientation: landscape) {
+    #keys #partners button { padding:0 5px; font-size:0; gap:0 }
   }
   kbd { background:white;color:#111; font:bold .83em Arial; text-shadow:none; padding:3px; border-radius:6px; min-width:1.75em; box-shadow:0 0 3px black }
   #album { padding:18px; border:none; background:#171525; color:white; border-radius:16px; width:min(92vw,480px); max-height:80dvh }
@@ -116,9 +122,9 @@
   </div>
   <div id="keys">
     <div id="partners" role="group" aria-label="Selfie partner" hidden>
-      <button value="Jason" aria-pressed="true">Jason</button>
-      <button value="Lucia" aria-pressed="false">Lucia</button>
-      <button value="Trio" aria-pressed="false">Trio</button>
+      <button value="Jason" aria-pressed="true"><img src="assets/phone/jason-avatar.svg" alt="">Jason</button>
+      <button value="Lucia" aria-pressed="false"><img src="assets/phone/lucia-avatar.svg" alt="">Lucia</button>
+      <button value="Trio" aria-pressed="false"><span><img src="assets/phone/jason-avatar.svg" alt=""><img src="assets/phone/lucia-avatar.svg" alt=""></span>Trio</button>
     </div>
     <button id="take" disabled>Take photo <kbd>R2</kbd></button>
     <button id="light"><span>Light off</span> <kbd>L1</kbd></button>
